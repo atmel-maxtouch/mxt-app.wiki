@@ -9,7 +9,7 @@ used to test out feature updates and upcoming fixes to the code.
 There are two main harnesses to build and compile the mxt-app source from Github. First is using the components
 available through GNU Autotools. 
 
-The Autotools components expect to see the mxt-app source code located in the subdirectory **src**. 
+The Autotools components expect to see the mxt-app source code located in the subdirectory **/src**. 
 The source code is structured to be portable and can be packaged by tools familiar with the Autotools structure.
 
 The second harness uses the Android OS, ndk-build along with the build-mxt-app.sh script.
