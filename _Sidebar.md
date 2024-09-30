@@ -1,5 +1,5 @@
 * [[Home]]
   * [[Object-based Protocol]]
 * [[Downloading and Compiling Source]]
-  * [[AUTOTOOLS]]
+  * [[Autotools]]
   * [[Android ndk-build]]
