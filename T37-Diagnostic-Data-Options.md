@@ -17,9 +17,10 @@ The default mode is to capture touch deltas. Self capacitance measurements are o
 Diagnostic data is written to FILE in CSV format. Format 0 is compatible with the maXTouch Studio Graphical Debug Viewer utility.
 
     --format *N* : Capture using Format 0 or 1. Format 0 - Outputs all nodes in single line (X0Y0, X0Y1, ... X1Y0). 
-                   Format 1 - Outputs in (X) row and (Y) column format. 
-                   Format 0 is compatible with Graphical Debug Viewer.
-
+                   Format 0 - Compatible wit MTS Graphical Debug Viewer
+                   Format 1 - Outputs in (X) row and (Y) column format
+                   Format 2 - Outputs in (X) row and (Y) column format with PASS/FAIL based on set signal limits per node
+                   
     --references : Capture references data.
 
     --self-cap-signals : Capture self cap signals.
