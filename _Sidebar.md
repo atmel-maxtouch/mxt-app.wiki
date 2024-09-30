@@ -5,7 +5,5 @@
   * [[Android ndk-build]]
   * [[Running mxt-app on Android]]
 
- * [Commands and Arguments]
+ * [[Commands and Arguments]]
 
-
-Sysfs<a id= 'sysfs'></a>
