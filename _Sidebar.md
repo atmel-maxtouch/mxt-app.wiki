@@ -20,6 +20,10 @@
   * [Bootloader Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#bootloader-commands)
  
 * [[Test Command Options]]
+  * [[T25 Self Test Options]]
+  * [[On Demand, BIST and POST Test Options]]
+  * [[Enhanced Diagnostics Messages]]
+
 
 
 
