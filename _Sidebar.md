@@ -5,7 +5,7 @@
   * [[Android ndk-build]]
   * [[Running mxt-app on Android]]
 
-* [[Commands and Arguments]]
+* [[Device Interfaces]]
   * [Finding and Specifying Device](https://github.com/atmel-maxtouch/mxt-app/wiki/Commands-and-Arguments#finding-and-specifying-device)
   * [sysfs](https://github.com/atmel-maxtouch/mxt-app/wiki/Commands-and-Arguments#sysfs)
   * [USB interface](https://github.com/atmel-maxtouch/mxt-app/wiki/Commands-and-Arguments#usb-interface)
