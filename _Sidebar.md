@@ -12,4 +12,7 @@
   * [I2C Debug Interface](https://github.com/atmel-maxtouch/mxt-app/wiki/Commands-and-Arguments#i2c-debug-interface)
   * [HIDRAW](https://github.com/atmel-maxtouch/mxt-app/wiki/Commands-and-Arguments#hidraw)
 
+* [[Commands and Arguments]]
+
+
 
