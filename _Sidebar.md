@@ -3,3 +3,4 @@
 * [[Downloading and Compiling Source]]
   * [[Autotools]]
   * [[Android ndk-build]]
+  * [[Running mxt-app on Android]]
