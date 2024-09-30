@@ -36,4 +36,4 @@ EXAMPLE: Captures 10 frames of deltas on touchscreen #1 in format #1
 
 EXAMPLE: Capture 10 frames of references on touchscreen #1 in format #1
 
-./mxt-app –debug-dump refs.txt –references –frame 10 -instance 0 –format 1
+   ./mxt-app –debug-dump refs.txt –references –frame 10 -instance 0 –format 1
