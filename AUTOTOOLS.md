@@ -23,7 +23,7 @@ To view the man page in a terminal at mxt-app root:
 
     man -M . mxt-app
 
-If USB support is required, the build platform requires a the libusb-1.0 library installed.
+If USB support is required, the build platform requires the libusb-1.0 library to be installed.
 
 To build the libusb library from source and install the library on the build platform, the following steps can be performed:
 
@@ -35,11 +35,11 @@ Change to the libusb directory:
 
     git checkout tags/v1.0.22 -b V1.0.22
 
-Modify the autogen.sh script to include the following flags when executing the configure command:
+Modify the **autogen.sh** script to include the following flags when executing the **configure** command:
  
     –disable-udev –disable-static
 
-Example:
+Example of full command:
 
     ./configure --enable-examples-build --enable-tests-build --disable-udev --disable-static
 
