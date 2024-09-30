@@ -7,7 +7,7 @@ The Android NDK is available from [https://developer.android.com/ndk/downloads](
 By default, the code will compile with USB driver support. A submodule containing an Android USB library called
 libusbdroid is required.
 
-To download the libusbdroid submodule into the root directory of the mxt-app source code, issue the commands:
+The libusbdroid source could will download to the _**/lib**_. To download the submodule issue the commands:
 
     git submodule init
     git submodule update
@@ -20,11 +20,11 @@ An option is available to compile without USB support if desired:
 
     ndk-build MXTAPP_NO_USB_SUPPORT=true
 
-To compile using enable debug:
+To enable debug use the following:
 
     ndk-build NDK-DEBUG=1
 
-To enable PIE support (for Android L)
+To enable PIE support (for Android L or below versions)
 
     ndk-build APP_PLATFORM=arndroid-16
 
@@ -33,6 +33,6 @@ The Android NDK will by default build the code for all non-deprecated ABIs. In t
 in the _**/libs**_ subdirectory.
 
 A combined script is also available called _**build-mxt-app.sh**_ which combines the process of creating mxt-app using
-both Autotools and Android NDK components. 
+both Autotools and Android NDK components.  The build script generates the binary outputs to the _**/mxt-app-<version>**_ folder.
 
-This script can be modified to create a custom build script for a specific
+This script can be modified to create a custom build script for a specific release package.
