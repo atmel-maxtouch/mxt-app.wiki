@@ -6,14 +6,15 @@ Capturing frames of diagnostic data allows the user to create a heat map of the 
 The default mode is to capture touch deltas. Self capacitance measurements are only available on some devices.
 
     --debug-dump *FILE* : The T37 Diagnostic Data object provides raw access to touch reference/delta measurements from
-                          the touch screen. Diagnostic data is written to FILE in CSV format. Format 0 is compatible with the maXTouch Studio
-                          Graphical Debug Viewer utility.
+                          the touch screen. 
 
     --frames *N* : Capture N frames of data.
 
     --instance *N* : Capture object instance N. Defaults to instance 0.
 
     --file-attr *N* : Select 0 to overwrite the file, select 1 to append to the file.
+
+Diagnostic data is written to FILE in CSV format. Format 0 is compatible with the maXTouch Studio Graphical Debug Viewer utility.
 
     --format *N* : Capture using Format 0 or 1. Format 0 - Outputs all nodes in single line (X0Y0, X0Y1, ... X1Y0). Format
                    1 - Outputs in (X) row and (Y) column format. Format 0 is compatible with Graphical Debug Viewer.
