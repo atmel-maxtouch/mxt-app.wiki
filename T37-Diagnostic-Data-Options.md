@@ -34,7 +34,7 @@ Diagnostic data is written to FILE in CSV format. Format 0 is compatible with th
 
 EXAMPLE: Captures 10 frames of deltas on touchscreen #1 in format #1
 
-    ./mxt-app –debug-dump deltas.txt –frame 10 –instance 0 –format 1
+    ./mxt-app –debug-dump deltas.csv --frames 10 --instance 0 --format 1
 
 EXAMPLE: Captures 10 frames of self cap deltas on touchscreen #1 (self cap only support format 0)
     
