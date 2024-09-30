@@ -9,11 +9,3 @@
 
 
 Sysfs<a id= 'sysfs'></a>
-
-(#sysfs)
-##[sysfs]
-* [[Sysfs]]
-
-[Header](#1.1)
-
-# 1.1 Header<a id='1.1'></a>
