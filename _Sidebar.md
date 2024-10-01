@@ -17,8 +17,6 @@
   * [[Configuration File Commands]]
   * [[Register READ/WRITE Commands]]
   * [[Bootloader Commands]]
-  * [[T72 T108 Frequency Sweep Tool]]
-  * [[5030 Bridge Boards Commands]]
  
 * [[Self Test Command Options]]
   * [[T25 Self Test Options]]
@@ -28,6 +26,8 @@
 * [[T68 Serial Data Commands]]
 * [[Broken Line Detection]]
 * [[Sensor variant Algorithm]]
+* [[T72 T108 Frequency Sweep Tool]]
+* [[5030 Bridge Boards Commands]]
 * [[Debug Options]]
 * [[Exit Values]]
 
