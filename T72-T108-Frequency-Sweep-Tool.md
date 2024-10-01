@@ -15,6 +15,15 @@ The input parameters include the following:
     Constant or Variable ADCs   : Constant or variable ADC's per X - Constant only supported at this time
     Dual X                      : Selection of Dual X or Single X
 
+The commands available for this feature are listed:
+
+    --freq-sweep FILE           : Required input parameters for frequency sweep feature. FILE - input test parameter file
+    -o [--output] FILE          : Output filename for frequency sweep results.  Output file is compatible with Frequency Sweep Tool Viewer in MTS
+
+Example:
+    
+    ./mxt-app --freq-sweep fs_setup.txt --output fs_output.txt
+
 A file within the subdirectory **_/src/test/fs_setup.txt_** provides details on the input parameters required to setup the test.
 The _**fs_setup.txt**_ should be located in the same directory as mxt-app or where mxt-app is executed if in the system PATH.
 
