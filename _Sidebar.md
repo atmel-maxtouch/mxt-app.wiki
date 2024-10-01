@@ -17,7 +17,7 @@
   * [[Configuration File Commands]]
   * [[Register READ/WRITE Commands]]
   * [[Bootloader Commands]]
-  * [[T72/T108 Frequency Sweep Tool]]
+  * [[T72 T108 Frequency Sweep Tool]]
   * [[5030 Bridge Boards Commands]]
  
 * [[Self Test Command Options]]
