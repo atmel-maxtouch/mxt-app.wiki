@@ -1,5 +1,5 @@
 * [[Home]]
-  * [[Object-based Protocol]][HIDRAW](https://github.com/atmel-maxtouch/mxt-app/wiki/Commands-and-Arguments#hidraw)
+  * [[Object-based Protocol]]
 * [[Downloading and Compiling Source]]
   * [[Autotools]]
   * [[Android ndk-build]]
