@@ -12,13 +12,6 @@
   * [[HIDRAW]]
 
 * [[Device Control Options]]
-  * [TCP Socket Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#tcp-socket-commands)
-  * [General Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#general-commands)
-  * [Configuration File Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#configuration-file-commands)
-  * [Register READ/WRITE Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#register-readwrite-commands)
-  * [Bootloader Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#bootloader-commands)
-
-* [[Device Control Options]]
   * [[TCP Socket Commands]]
   * [[General Commands]]
   * [[Configuration File Commands]]
