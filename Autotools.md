@@ -1,10 +1,10 @@
 Using Autotools scripts to build mxt-app
 ----------------------------------------
 
-The Autotools configuration file called **configure.ac** is used to create a **configure** shell script which will be run
-before the build of the mxt-app. The **Makefile.am** file indicates the source files and options to be used in the build.
-The main script to start the compile is the **autogen.sh** shell script. An auto-generated **Makefile** will be created and
-used with the GCC compiler or cross-compiler to create the binary file **mxt-app**.
+The Autotools configuration file called **configure.ac** is used to create a **configure** shell script which will setup build
+options for mxt-app. The **Makefile.am** file indicates the source files and options to be used in the build.
+The **autogen.sh** shell script starts the compile.  An auto-generated **Makefile** will be created and used with the GCC compiler
+or cross-compiler to create the **mxt-app** binary files.
 
 To compile using Autotools using the build machine type as a target: (typically x86):
 
