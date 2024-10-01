@@ -18,7 +18,8 @@ The input parameters include the following:
 The commands available for this feature are listed:
 
     --freq-sweep FILE           : Required input parameters for frequency sweep feature. FILE - input test parameter file
-    -o [--output] FILE          : Output filename for frequency sweep results.  Output file is compatible with Frequency Sweep Tool Viewer in MTS
+    -o [--output] FILE          : Output filename for frequency sweep results.  
+                                  Output file is compatible with Frequency Sweep Tool Viewer in MTS
 
 Example:
     
