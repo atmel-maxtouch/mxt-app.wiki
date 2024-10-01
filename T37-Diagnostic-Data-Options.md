@@ -21,17 +21,17 @@ Diagnostic data is written to FILE in CSV format. Format 0 is compatible with th
                    Format 1 - Outputs in (X) row and (Y) column format
                    Format 2 - Outputs in (X) row and (Y) column format with PASS/FAIL based on set signal limits per node
                    
-    --references : Capture references data.
+    --references : Capture references data
 
-    --self-cap-signals : Capture self cap signals.
+    --self-cap-signals : Capture self cap signals
 
-    --self-cap-deltas : Capture self cap deltas.
+    --self-cap-deltas : Capture self cap deltas
 
-    --self-cap-refs : Capture self cap references.
+    --self-cap-refs : Capture self cap references
 
-    --active-stylus-deltas : Capture active stylus deltas.
+    --active-stylus-deltas : Capture active stylus deltas
 
-    --active-stylus-refs : Capture active stylus references.
+    --active-stylus-refs : Capture active stylus references
 
 EXAMPLE: Captures 10 frames of deltas on touchscreen #1 in format #1
 
