@@ -21,9 +21,9 @@ EXAMPLES -- Display T72 messages for 3 seconds with a filter type for T72
 
 The following commands will reset, calibrate or save golden references:
 
-    --reset : Reset the device, equivalent to software reset of device
+    --reset     : Reset the device, equivalent to software reset of device
     --calibrate : Sends calibrate command
-    -g : Captures and stores a set of golden references, if object is available
+    -g          : Captures and stores a set of golden references, if object is available
 
 The following self-cap tuning commands will request the chip firmware to tune the self-cap parameters and store the
 parameters in non-volatile memory (NVRAM) outside the configuration memory area, or as part of the configuration
