@@ -6,6 +6,7 @@ General Commands
     -M [--messages] [*timeout*] : Prints the messages until timeout seconds have passed. If no timeout is provided,
                                   continue until the user presses Ctrl-C. Zero timeout reads once. 
                                   Provide -F [--msg-filter] TYPE option to filter by a specific object.
+    -F [--msg-filter] TYPE : message filtering by object TYPE
 
 EXAMPLES -- Display T72 messages for 3 seconds with a filter type for T72
 
