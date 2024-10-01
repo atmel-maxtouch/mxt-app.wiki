@@ -7,7 +7,7 @@ The Android NDK is available from [https://developer.android.com/ndk/downloads](
 By default, the code will compile with USB driver support. A submodule containing an Android USB library called
 libusbdroid is required.
 
-The libusbdroid source could will download to the _**/lib**_. To download the submodule issue the commands:
+The libusbdroid source will download to the _**/lib**_ subdirectory. To download the submodule issue the commands:
 
     git submodule init
     git submodule update
@@ -32,7 +32,7 @@ The Android NDK will by default build the code for all non-deprecated ABIs. In t
 (arm4-v8a, x86_64, mips64, armeabi-v7a, armeabi, x86, mips) and Linux (32bit, aarch64, arm, armhf, x86) can be found
 in the _**/libs**_ subdirectory.
 
-A combined script is also available called _**build-mxt-app.sh**_ which combines the process of creating mxt-app using
+A shell script is also available named_**build-mxt-app.sh**_ which combines the process of creating mxt-app using
 both Autotools and Android NDK components.  The build script generates the binary outputs to the _**/mxt-app-version**_ folder.
 
     Example:
