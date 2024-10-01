@@ -13,7 +13,7 @@
   * [HIDRAW](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Interfaces#hidraw)
 
 * [[Device Interfaces]]
-  * [[Sysfs]]
+  * [[Sysfs Interface]]
   * [[USB Interface]]
   * [[I2C Debug Interface]]
   * [[HIDRAW]]
