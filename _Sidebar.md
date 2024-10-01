@@ -12,6 +12,13 @@
   * [I2C Debug Interface](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Interfaces#i2c-debug-interface)
   * [HIDRAW](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Interfaces#hidraw)
 
+* [[Device Interfaces]]
+  * [[Sysfs]]
+  * [[USB Interface]]
+  * [[I2C Debug Interface]]
+  * [[HIDRAW]]
+
+
 * [[Device Control Options]]
   * [TCP Socket Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#tcp-socket-commands)
   * [General Commands](https://github.com/atmel-maxtouch/mxt-app/wiki/Device-Control-Options#general-commands)
