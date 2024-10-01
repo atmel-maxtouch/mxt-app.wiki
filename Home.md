@@ -13,5 +13,5 @@ The mxt-app can also communicate to the maXTouch controller through USB and HIDR
 
 All testing has been done using the Ubuntu OS version 16.04. Any critical libraries or tools that need to be installed will be mentioned in this documentation.
 
-The information within this document will reference the standard Linux kernel. Where possible, differences between the
+The information within this WIKI will reference the standard Linux kernel. Whenever possible, differences between the
 Linux “distributions” (for example, Android) in terms of tools, directory locations or behavior will be noted.
