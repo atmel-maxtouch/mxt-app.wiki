@@ -1,5 +1,5 @@
 * [[Home]]
-  * [[Object-based Protocol]]
+   * [[Object-based Protocol]]
 * [[Downloading and Compiling Source]]
   * [[Autotools]]
   * [[Android ndk-build]]
@@ -23,18 +23,13 @@
   * [[T25 Self Test Options]]
   * [[On Demand, BIST and POST Test Options]]
   * [[Enhanced Diagnostics Messages]]
-
 * [[T37 Diagnostic Data Options]]
-
 * [[T68 Serial Data Commands]]
-
 * [[Broken Line Detection]]
-
 * [[Sensor variant Algorithm]]
-
 * [[Debug Options]]
-
 * [[Exit Values]]
+
 
 
 
