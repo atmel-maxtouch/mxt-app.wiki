@@ -5,9 +5,11 @@ The USBtoI2C 5030 Bridge Board is supported using a propriety interface. This in
 
 The following command options are available to allow custom configuration of the board.
 
-  --bridge-config 0xnn    : 0xnn, slave address of maXTouch chip, save address saved into EEPROM of bridge
-  --switch-fast           : Switches the bridge board to QRG I/F mode, no USB-HID reports, only USB5030 protocol
-  --switch-parallel       : Switches to HID Parallel Digitizer mode.  Takes I2C touch coordinates and converts to USB-HID packets
+   --bridge-config 0xnn    : 0xnn, slave address of maXTouch chip, save address saved into EEPROM of bridge
+
+   --switch-fast           : Switches the bridge board to QRG I/F mode, no USB-HID reports, only USB5030 protocol
+
+   --switch-parallel       : Switches to HID Parallel Digitizer mode.  Takes I2C touch coordinates and converts to USB-HID packets
 
 
 
