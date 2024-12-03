@@ -16,9 +16,14 @@ For example the signal limits for the sensor should be entered before running th
     -odtest=*XX* : Run the on-demand test
 
 Where XX, CMDs available to use:
-    0x31 – Run the power test
-    0x32 – Run the Pin Fault test
-    0x33 – Run the Signal Limit test
-    0x3E – Run all the tests in the order above
+
+      0x31 – Run the power test
+
+      0x32 – Run the Pin Fault test
+
+      0x33 – Run the Signal Limit test
+
+      0x3E – Run all the tests in the order above
+
 
 Passing or failing results are listed for each test.
