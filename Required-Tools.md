@@ -1,3 +1,5 @@
+PAGE IS PENDING UPDATES:
+
 The following are tools required to compile mxt-app and instructions on how to load onto Ubuntu.
 Ubuntu 16.04 is used for these instructions.
 
@@ -17,9 +19,16 @@ Install libtool
 
    sudo apt-get install libtool-bin
 
-Instal an edit tool
+Install an edit tool
 
    sudo add-apt-repository ppa:webupd8team/sublime-text-3
    sudo apt-get update
    sudo apt-get install sublime-text-installer
 
+Install gawk
+
+  sudo apt install gawk
+
+Install libusb1.0 library
+
+  sudo apt-get install libusb-1.0-0-dev
