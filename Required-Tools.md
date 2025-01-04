@@ -37,3 +37,5 @@ Install gcc-arm-linux-gnueabihf to compile code
 
 sudo apt-get install gcc-arm-linux-gnueabihf
 
+Install openssl development headers onto Ubuntu
+
