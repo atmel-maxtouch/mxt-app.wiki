@@ -32,3 +32,8 @@ Install gawk
 Install libusb1.0 library
 
   sudo apt-get install libusb-1.0-0-dev
+
+Install gcc-arm-linux-gnueabihf to compile code
+
+sudo apt-get install gcc-arm-linux-gnueabihf
+
