@@ -44,3 +44,7 @@ sudo apt-get install openssl
 Install libssl
 
 sudo apt-get install libssl-dev
+
+also install for 32bit if cross compiling with a 64bit machine.
+
+sudo apt-get install libssl-dev:i386
