@@ -48,3 +48,11 @@ sudo apt-get install libssl-dev
 also install for 32bit if cross compiling with a 64bit machine.
 
 sudo apt-get install libssl-dev:i386
+
+Modifications due to new openssl placement of headers.
+
+ cd /usr/include/openssl/
+
+ sudo ln -s /usr/include/gnutls/openssl.h .
+
+ sudo ln -s ../x86_64-linux-gnu/openssl/opensslconf.h .
