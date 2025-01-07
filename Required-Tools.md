@@ -38,10 +38,12 @@ Version installed: (GNU Awk 4.1.3, API: 1.1 (GNU MPFR 3.1.4, GNU MP 6.1.0))
 Install libusb1.0 library
 
   sudo apt-get install libusb-1.0-0-dev
-Version installed: 
+Version installed: (2:1.0.20-1)
+
 Install gcc-arm-linux-gnueabihf to compile code
 
 sudo apt-get install gcc-arm-linux-gnueabihf
+Version installed: (4:5.3.1-1ubuntu1)
 
 Install openssl development headers onto Ubuntu, if not already
 
