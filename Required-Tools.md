@@ -48,14 +48,19 @@ Version installed: (4:5.3.1-1ubuntu1)
 Install openssl development headers onto Ubuntu, if not already
 
 sudo apt-get install openssl
+Version installed: (1.0.2g-1ubuntu4.20)
 
 Install libssl
 
 sudo apt-get install libssl-dev
 
+Version installed: (1.0.2g-1ubuntu4.20)
+
 also install for 32bit if cross compiling with a 64bit machine.
 
 sudo apt-get install libssl-dev:i386
+
+Version installed: (1.02g-1ubuntu4.20)
 
 Modifications due to new openssl placement of headers.
 
