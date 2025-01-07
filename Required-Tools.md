@@ -74,3 +74,7 @@ Install meld
 
 sudo apt-get install meld
 Version installed: (3.14.2-1)
+
+Install libusb for USB support in embedded Linux kernels
+
+Version installed: (2:1.0.20-1)
