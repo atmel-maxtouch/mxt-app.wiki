@@ -77,4 +77,8 @@ Version installed: (3.14.2-1)
 
 Install libusb for USB support in embedded Linux kernels
 
+sudo apt-get install libusb-1.0-0-dev:i386
+and
+sudo apt-get install libusb-1.0-0-dev:amd64
+
 Version installed: (2:1.0.20-1)
