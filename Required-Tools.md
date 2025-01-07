@@ -69,3 +69,8 @@ Modifications due to new openssl placement of headers.
  sudo ln -s /usr/include/gnutls/openssl.h .
 
  sudo ln -s ../x86_64-linux-gnu/openssl/opensslconf.h .
+
+Install meld
+
+sudo apt-get install meld
+Version installed: (3.14.2-1)
