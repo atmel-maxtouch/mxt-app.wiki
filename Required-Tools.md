@@ -5,34 +5,40 @@ Ubuntu 16.04 is used for these instructions.
 
 Install autotools
 
-  sudo apt-get install autotools-dev
+  sudo apt-get install autotools-dev\
+Version installed: (20150820.1)
 
 Install autoconf
 
   sudo apt-get install autoconf
+Version installed: (2.69-9)
 
 Install make
 
    sudo apt install make
+Version installed: (GNU Make 4.1)
 
 Install libtool
 
    sudo apt-get install libtool-bin
+Version installed: (2.4.6-0.1)
 
 Install an edit tool
 
    sudo add-apt-repository ppa:webupd8team/sublime-text-3
    sudo apt-get update
    sudo apt-get install sublime-text-installer
+Version installed: (Sublime Text Build 3126)
 
 Install gawk
 
   sudo apt install gawk
+Version installed: (GNU Awk 4.1.3, API: 1.1 (GNU MPFR 3.1.4, GNU MP 6.1.0))
 
 Install libusb1.0 library
 
   sudo apt-get install libusb-1.0-0-dev
-
+Version installed: 
 Install gcc-arm-linux-gnueabihf to compile code
 
 sudo apt-get install gcc-arm-linux-gnueabihf
