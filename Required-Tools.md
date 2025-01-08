@@ -82,3 +82,9 @@ and
 sudo apt-get install libusb-1.0-0-dev:amd64
 
 Version installed: (2:1.0.20-1)
+
+For maxtouch linux install the following tools:
+
+Install arm-linux-gnueabi-gcc
+
+Version installed: (4:5.3.1-1ubuntu1)
