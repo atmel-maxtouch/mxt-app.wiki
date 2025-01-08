@@ -88,3 +88,8 @@ For maxtouch linux install the following tools:
 Install arm-linux-gnueabi-gcc
 
 Version installed: (4:5.3.1-1ubuntu1)
+
+Install bison and flex
+
+Version installed: (2.6.0-11) flex
+Version installed: (2:3.0.4.dfsg-1) bison
