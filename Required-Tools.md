@@ -93,3 +93,7 @@ Install bison and flex
 
 Version installed: (2.6.0-11) flex
 Version installed: (2:3.0.4.dfsg-1) bison
+
+If using other tools like smatch, then requires libsqlite3
+
+sudo apt-get install libsqlite3-dev
