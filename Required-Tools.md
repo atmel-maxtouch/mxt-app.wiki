@@ -97,3 +97,6 @@ Version installed: (2:3.0.4.dfsg-1) bison
 If using other tools like smatch, then requires libsqlite3
 
 sudo apt-get install libsqlite3-dev
+
+sudo apt install python-pip
+
