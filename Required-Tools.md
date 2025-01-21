@@ -100,3 +100,8 @@ sudo apt-get install libsqlite3-dev
 
 sudo apt install python-pip
 
+Ncurse package needed for make menuconfig
+
+sudo apt-get install libncurses-dev
+
+
