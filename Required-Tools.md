@@ -20,7 +20,7 @@ Version installed: (GNU Make 4.1)
 
 Install libtool
 
-   sudo apt-get install libtool-bin
+   sudo apt-get install libtool-bin\
 Version installed: (2.4.6-0.1)
 
 Install an edit tool
