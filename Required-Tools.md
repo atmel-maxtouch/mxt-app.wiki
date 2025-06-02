@@ -1,7 +1,7 @@
 PAGE IS PENDING UPDATES:
 
 The following are tools required to compile mxt-app and instructions on how to load onto Ubuntu.
-Ubuntu 16.04 is used for these instructions.
+Ubuntu 16.04 is used for these instructions unless noted.
 
 Install autotools
 
@@ -10,7 +10,7 @@ Version installed: (20150820.1)
 
 Install autoconf
 
-  sudo apt-get install autoconf
+  sudo apt-get install autoconf\
 Version installed: (2.69-9)
 
 Install make
