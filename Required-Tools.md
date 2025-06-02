@@ -42,7 +42,7 @@ Version installed: (2:1.0.20-1)
 
 Install gcc-arm-linux-gnueabihf to compile code
 
-sudo apt-get install gcc-arm-linux-gnueabihf
+sudo apt install gcc-arm-linux-gnueabihf
 Version installed: (4:5.3.1-1ubuntu1)
 
 Install openssl development headers onto Ubuntu, if not already
@@ -104,5 +104,5 @@ Ncurse package needed for make menuconfig
 
 sudo apt-get install libncurses-dev
 
-For 32bit multi arch support
+For 32bit multi arch support - don't install
 sudo apt install gcc-multilib g++-multilib
