@@ -113,4 +113,8 @@ Ubuntu 16.04 packages to install
 
 32bit libraries for compiling on a machine
 sudo apt install libc6-dev-i386
+sudo apt-get install lib32z1-dev
+sudo apt-get install lib32ncurses5-dev
+sudo apt-get install binutils-multiarch
+
 
