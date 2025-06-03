@@ -104,5 +104,13 @@ Ncurse package needed for make menuconfig
 
 sudo apt-get install libncurses-dev
 
-For 32bit multi arch support - don't install
+For 32bit multi arch support - don't install unless OS is clean
+May overwrite current gcc
+
 sudo apt install gcc-multilib g++-multilib
+
+Ubuntu 16.04 packages to install
+
+32bit libraries for compiling on a machine
+sudo apt install libc6-dev-i386
+
