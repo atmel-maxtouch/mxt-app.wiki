@@ -1,7 +1,10 @@
 Using Android ndk-build to compile mxt-app
 ------------------------------------------
 
-The second build harness uses the Android OS, ndk-build scripts. For this user guide, Android NDK revision 10e is used.
+The second build harness uses the Android OS, ndk-build scripts.
+
+Android NDK revision 10e is used but a newer version will be required for newer Android releases.
+
 The Android NDK is available from [https://developer.android.com/ndk/downloads](https://developer.android.com/ndk/downloads)
 
 By default, the code will compile with USB driver support. A submodule containing an Android USB library called
