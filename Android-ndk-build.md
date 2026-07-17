@@ -32,11 +32,11 @@ The Android NDK will by default build the code for all non-deprecated ABIs. In t
 (arm4-v8a, x86_64, mips64, armeabi-v7a, armeabi, x86, mips) and Linux (32bit, aarch64, arm, armhf, x86) can be found
 in the _**/libs**_ subdirectory.
 
-A shell script is also available named_**build-mxt-app.sh**_ which combines the process of creating mxt-app using
+A shell script is also available named _**build-mxt-app.sh**_ which combines the process of creating mxt-app using
 both Autotools and Android NDK components.  The build script generates the binary outputs to the _**/mxt-app-version**_ folder.
 
     Example:
 
         /mxt-app-1.40
 
-This script can be modified to create a custom build script for a specific release package.
+The script can be modified to create a custom build script for a specific release package.
