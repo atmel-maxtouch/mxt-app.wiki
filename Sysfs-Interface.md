@@ -10,7 +10,7 @@ The sysfs interface is used in conjunction with the Linux kernel driver. It acce
 
 Where
 
-    d : driver name – atmel_mxt_ts or mchip_spi_ts
+    d : driver name – atmel_mxt_ts, mchp_spi_ts, or mchp_mtch
     b : I2C adapter bus number
     spi-b : SPI bus number
     xx : I2C address of device
@@ -26,14 +26,20 @@ The sysfs attributes used under this directory to interface to the device are th
     debug_v2_enable, debug_msg, debug_notify : Optional improved binary interface to retrieve messages. Maximum
                                                number of messages held in buffer is 200.
 
-The following are examples on how to specify a particular device found over the sysfs interface:
+By default the maXTouch or MTCH device will be found by auto scanning for the slave address.
+
+If a specific device is needed, the examples below show how to specify a particular device using the sysfs interface:
 
 EXAMPLE: Find specific I2C device on bus adapter #1 at slave address 0x4b
 
-    ./mxt-app -d: sysfs_i2c:1-004b
+    ./mxt-app -d sysfs_i2c:1-004b
 
 EXAMPLE: Find a specific SPI device on bus adapter #1 on chip select #3
 
-    ./mxt-app -d: sysfs_spi:1-3
+    ./mxt-app -d sysfs_spi:1-3
 
+For the MTCH device, a special --driver DRIVER argument is required.
 
+EXAMPLE: Find a MTCH device using auto scan.
+
+   ./mxt-app --driver mtch
