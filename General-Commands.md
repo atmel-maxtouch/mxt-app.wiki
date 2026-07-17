@@ -34,6 +34,8 @@ RAM.
     --self-cap-tune-nvram : Tune and calibrate the self capacitance settings and store them to NVRAM with no update to
                             the Config CHECKSUM.
 
+Get the version of the mxt-app or set the blocksize for reads and writes
+
      --version : Print version of mxt-app
      --block-size [*BLOCKSIZE*] : Sets the I2C block size for i2c-dev reads and i2c-dev bootloader writes. (Default 255
                                   bytes).
