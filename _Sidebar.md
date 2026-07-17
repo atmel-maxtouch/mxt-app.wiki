@@ -4,20 +4,17 @@
   * [[Autotools]]
   * [[Android ndk-build]]
   * [[Running mxt-app on Android]]
-
 * [[Device Interfaces]]
   * [[Sysfs Interface]]
   * [[USB Interface]]
   * [[I2C Debug Interface]]
   * [[HIDRAW]]
-
 * [[Device Control Options]]
   * [[TCP Socket Commands]]
   * [[General Commands]]
   * [[Configuration File Commands]]
   * [[Register READ/WRITE Commands]]
   * [[Bootloader Commands]]
- 
 * [[Self Test Command Options]]
   * [[T25 Self Test Options]]
   * [[On Demand, BIST and POST Test Options]]
