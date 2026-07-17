@@ -24,7 +24,11 @@ To enable generation of the man page using pandoc (requires installation of pand
 
 To view the man page in a terminal at mxt-app root:
 
-    man -M . mxt-app
+    man -M ./mxt-app
+
+To enable generation of an ODT READ.ME doc using pandoc:
+
+    ./autogen.sh --enable-odt
 
 If USB support is required, the build platform requires the libusb-1.0 library to be installed.
 
