@@ -16,3 +16,5 @@ All testing has been done using the Ubuntu OS version 16.04 and 22.04. Any criti
 
 The information within this wiki will reference the standard Linux kernel. Whenever possible, differences between the
 Linux “distributions” (for example, Android) in terms of tools, directory locations or behavior will be noted.
+
+Last updated: 07/16/2026
