@@ -5,8 +5,19 @@ Configuration File Commands
                     OBP_RAW .raw format.
 
     --save *FILE* : Save config to FILE in either OBP_RAW .raw or .xcfg format.
+    --format N  : Save configuration in a specific format, where N - 0 to 3. Works along with --save option
+
+Example load and save commands:
+
+        ./mxt-app --load config_file.xcfg or .raw
+
+        ./mxt-app --save config_file.xcfg or .raw
+
+
+
 
     --format N  : Save configuration in a specific format, where N - 0 to 3. Works along with --save option
+
 
     --backup[=COMMAND] : Backup configuration to NVRAM, where COMMAND is one of the following:
                        : 0x11 - Unfreeze or resume all operations
